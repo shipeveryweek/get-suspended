@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Banned on X Simulator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sign Up View -->
+    <div id="signup-view" class="view active">
+        <div class="container">
+            <div class="logo">𝕏</div>
+            <h1>Happening now</h1>
+            <p class="subtitle">Join today.</p>
+
+            <div class="signup-form">
+                <input type="text" id="username" placeholder="Username" />
+                <input type="email" id="email" placeholder="Email" />
+                <input type="password" id="password" placeholder="Password" value="PleaseDontBanMe123" />
+                <button id="signup-btn" class="btn-primary">Create account</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Feed View -->
+    <div id="feed-view" class="view">
+        <div class="app-container">
+            <div class="header">
+                <div class="logo-small">𝕏</div>
+                <div class="user-info">
+                    <span id="display-username"></span>
+                </div>
+            </div>
+
+            <div class="compose-box">
+                <textarea id="post-text" placeholder="What is happening?!"></textarea>
+                <button id="post-btn" class="btn-primary">Post</button>
+            </div>
+
+            <div class="suggestions">
+                <h3>Who to follow</h3>
+                <div class="user-card">
+                    <div class="user-details">
+                        <strong>Belon Busk</strong>
+                        <span>@belonbusk</span>
+                    </div>
+                    <button class="btn-follow" data-user="belonbusk">Follow</button>
+                </div>
+                <div class="user-card">
+                    <div class="user-details">
+                        <strong>Dack Dorky</strong>
+                        <span>@dackdorky</span>
+                    </div>
+                    <button class="btn-follow" data-user="dackdorky">Follow</button>
+                </div>
+                <div class="user-card">
+                    <div class="user-details">
+                        <strong>Ship Every Week</strong>
+                        <span>@shipeveryweek</span>
+                    </div>
+                    <button class="btn-follow" data-user="shipeveryweek">Follow</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Suspended View -->
+    <div id="suspended-view" class="view">
+        <div class="container">
+            <div class="logo">𝕏</div>
+            <div class="suspension-message">
+                <h1>Account Suspended</h1>
+                <p>Your account has been suspended for violating our Terms of Service.</p>
+                <div class="violation-box">
+                    <p><strong>Reason:</strong> <span id="suspension-reason">Existing</span></p>
+                    <p class="small">After careful review, we have determined that you violated our community guidelines. This decision is final.</p>
+                </div>
+                <button id="appeal-btn" class="btn-secondary">Appeal (won't work)</button>
+                <button id="restart-btn" class="btn-primary">Try Again</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banned Feed View (Can't interact) -->
+    <div id="banned-feed-view" class="view">
+        <div class="app-container banned">
+            <div class="header">
+                <div class="logo-small">𝕏</div>
+                <div class="user-info">
+                    <span id="banned-display-username"></span>
+                    <span class="banned-badge">SUSPENDED</span>
+                </div>
+            </div>
+
+            <div class="compose-box">
+                <textarea id="banned-post-text" placeholder="What is happening?!"></textarea>
+                <button id="banned-post-btn" class="btn-primary">Post</button>
+            </div>
+
+            <div class="suggestions">
+                <h3>Who to follow</h3>
+                <div class="user-card">
+                    <div class="user-details">
+                        <strong>Belon Busk</strong>
+                        <span>@belonbusk</span>
+                    </div>
+                    <button class="btn-follow-banned" data-user="belonbusk">Follow</button>
+                </div>
+                <div class="user-card">
+                    <div class="user-details">
+                        <strong>Dack Dorky</strong>
+                        <span>@dackdorky</span>
+                    </div>
+                    <button class="btn-follow-banned" data-user="dackdorky">Follow</button>
+                </div>
+                <div class="user-card highlighted">
+                    <div class="user-details">
+                        <strong>Ship Every Week</strong>
+                        <span>@shipeveryweek</span>
+                    </div>
+                    <button class="btn-follow-banned" data-user="shipeveryweek">Follow</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="disclaimer">
+        This is a parody. Not affiliated with X Corp or Twitter.
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
